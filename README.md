@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=160&text=Samet%20Kaplan&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Game%20%26%20Playable%20Ads&descSize=18&descAlignY=72" alt="Samet Kaplan, Full-Stack Developer, Game and Playable Ads" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=800&height=80&lines=Samet+Kaplan;Full-Stack+Developer;Game+%26+Playable+Ads" alt="Samet Kaplan, Full-Stack Developer, Game and Playable Ads" />
 </p>
 
 <p align="center">
